@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesca del Calamar Diamante</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #ffffff;
+      background-color: #001f3f;
+    }
+    .seccion {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .header { background-color: #003366; }
+    .sobre-mi { background-color: #004080; }
+    .tips { background-color: #0059b3; }
+    .galeria { background-color: #003366; }
+    .contacto { background-color: #0066cc; }
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      padding: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .galeria-grid img {
+      width: 100%;
+      border-radius: 10px;
+      border: 2px solid #fff;
+      transition: transform 0.3s ease;
+    }
+    .galeria-grid img:hover { transform: scale(1.05); }
+    img {
+      width: 200px;
+      border-radius: 10px;
+      margin-top: 20px;
+      border: 2px solid #fff;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+    input, textarea {
+      width: 90%;
+      max-width: 400px;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    button {
+      padding: 12px 20px;
+      background-color: #00aaff;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 24px; }
+      h2 { font-size: 20px; }
+      p, ul li { font-size: 16px; }
+      .seccion { padding: 30px 15px; }
+      input, textarea { font-size: 14px; padding: 8px; }
+      button { width: 100%; font-size: 16px; padding: 12px; }
+      .galeria-grid { grid-template-columns: 1fr; }
+      img { max-width: 100%; height: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="seccion header">
+    <h1>Pesca del Calamar Diamante</h1>
+    <p>Descubre todo sobre esta fascinante actividad marina.</p>
+  </div>
+
+  <div class="seccion sobre-mi">
+    <h2>¿Qué es el calamar diamante?</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Heterololigo_bleekeri.jpg/640px-Heterololigo_bleekeri.jpg" alt="Calamar diamante" />
+    <p>El calamar diamante es una especie muy buscada en zonas costeras. Su pesca requiere técnica, experiencia y respeto por el mar.</p>
+  </div>
+
+  <div class="seccion tips">
+    <h2>Consejos para pescadores</h2>
+    <ul>
+      <li>🌕 Mejor pescar durante la noche, con luz artificial</li>
+      <li>🎣 Usa señuelos luminosos o "jigs"</li>
+      <li>🛥️ Zonas ideales: aguas profundas cerca de la costa</li>
+      <li>🕐 Temporada alta: entre octubre y marzo</li>
+    </ul>
+  </div>
+
+  <div class="seccion galeria">
+    <h2>Galería de pesca</h2>
+    <div class="galeria-grid">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Squid_fishing_night_view.jpg/640px-Squid_fishing_night_view.jpg" alt="Pesca nocturna" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Squid_on_market.jpg/640px-Squid_on_market.jpg" alt="Calamares recién pescados" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Squid_Jigging.jpg/640px-Squid_Jigging.jpg" alt="Jig para calamar" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Squid_fishing_boat.jpg/640px-Squid_fishing_boat.jpg" alt="Barco de pesca" />
+    </div>
+  </div>
+
+  <div class="seccion contacto">
+    <h2>Solicita información</h2>
+    <form onsubmit="return enviarFormulario()">
+      <input type="text" id="nombre" placeholder="Tu nombre" required /><br><br>
+      <input type="email" id="email" placeholder="Tu correo electrónico" required /><br><br>
+      <textarea id="mensaje" placeholder="¿Qué te gustaría saber?" rows="5" required></textarea><br><br>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script>
+    function enviarFormulario() {
+      const nombre = document.getElementById("nombre").value;
+      const email = document.getElementById("email").value;
+      const mensaje = document.getElementById("mensaje").value;
+
+      alert(`Gracias, ${nombre}. Te responderemos pronto al correo ${email}.`);
+
+      document.getElementById("nombre").value = "";
+      document.getElementById("email").value = "";
+      document.getElementById("mensaje").value = "";
+
+      return false;
+    }
+  </script>
+
+</body>
+</html>
+
+
+
+
+
